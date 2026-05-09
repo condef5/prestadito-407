@@ -1,0 +1,14 @@
+vladi_partial_one:
+  loan: vladi_loan
+  amount: 500.00
+  paid_on: <%= 1.month.ago.to_date %>
+
+vladi_partial_two:
+  loan: vladi_loan
+  amount: 300.00
+  paid_on: <%= 2.weeks.ago.to_date %>
+
+ana_full_payment:
+  loan: ana_paid_loan
+  amount: 2400.00
+  paid_on: <%= 6.months.ago.to_date %>
